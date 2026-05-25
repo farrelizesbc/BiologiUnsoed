@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Curriculum Roadmap: S1 Biologi Unsoed</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        @page {
+            size: A4;
+            margin: 18mm 15mm;
+            background-color: #f7f9f6;
+            @bottom-right {
+                content: counter(page);
+                font-family: 'Segoe UI', sans-serif;
+                font-size: 8.5pt;
+                color: #8da396;
+            }
+            @bottom-left {
+                content: "Peta Kurikulum S1 Biologi Unsoed";
+                font-family: 'Segoe UI', sans-serif;
+                font-size: 8.5pt;
+                color: #8da396;
+            }
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+            color: #2b3a32;
+            background-color: #f7f9f6;
+            font-size: 10pt;
+            line-height: 1.5;
+        }
+        
+        /* Premium Full-bleed Header Look via negative margins */
+        .hero-banner {
+            background-color: #1e3f20;
+            color: #ffffff;
+            margin: -18mm -15mm 25px -15mm;
+            padding: 35px 20mm;
+            border-bottom: 6px solid #c9a054;
+        }
+        .hero-banner h1 {
+            margin: 0;
+            font-size: 22pt;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            color: #ffffff;
+        }
+        .hero-banner p {
+            margin: 6px 0 0 0;
+            font-size: 11.5pt;
+            color: #bcd4c5;
+            font-style: italic;
+        }
+        .meta-info {
+            margin-top: 15px;
+            font-size: 9pt;
+            color: #e4ece7;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .year-title {
+            font-size: 15pt;
+            color: #112a13;
+            border-bottom: 2px solid #c9a054;
+            padding-bottom: 5px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            font-weight: bold;
+            page-break-after: avoid;
+        }
+        
+        /* Two-column semester layout via standard display: block and clear structure */
+        .semester-container {
+            margin-bottom: 25px;
+            page-break-inside: avoid;
+        }
+        
+        .semester-box {
+            background-color: #ffffff;
+            border-radius: 6px;
+            border: 1px solid #dee5e0;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+        }
+        
+        .semester-header {
+            border-bottom: 2px solid #f0f4f1;
+            padding-bottom: 8px;
+            margin-bottom: 12px;
+        }
+        
+        .semester-name {
+            font-size: 12.5pt;
+            font-weight: bold;
+            color: #1e3f20;
+        }
+        
+        .semester-sks {
+            float: right;
+            background-color: #e3ede6;
+            color: #112a13;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 8.5pt;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        
+        .course-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .course-item {
+            padding: 8px 0;
+            border-bottom: 1px dashed #f0f4f1;
+        }
+        .course-item:last-child {
+            border-bottom: none;
+        }
+        
+        .course-code {
+            font-family: monospace;
+            font-size: 9pt;
+            color: #c9a054;
+            font-weight: bold;
+            display: inline-block;
+            width: 75px;
+        }
+        
+        .course-title {
+            font-weight: 600;
+            color: #222222;
+            font-size: 10pt;
+        }
+        
+        .course-sks-tag {
+            font-size: 8.5pt;
+            color: #627569;
+            font-style: italic;
+        }
+        
+        .course-desc {
+            margin: 4px 0 0 75px;
+            font-size: 9pt;
+            color: #55635a;
+            line-height: 1.4;
+        }
+        
+        /* Highlight items */
+        .highlight-box {
+            background-color: #fffdf1;
+            border-left: 4px solid #c9a054;
+            padding: 12px 15px;
+            margin-top: 25px;
+            border-radius: 0 6px 6px 0;
+            page-break-inside: avoid;
+        }
+        .highlight-box h4 {
+            margin: 0 0 5px 0;
+            color: #947132;
+            font-size: 10.5pt;
+            text-transform: uppercase;
+        }
+        .highlight-box p {
+            margin: 0;
+            font-size: 9.5pt;
+            color: #5c533f;
+        }
+        
+        .footer-summary {
+            background-color: #1e3f20;
+            color: #ffffff;
+            padding: 25px;
+            border-radius: 6px;
+            margin-top: 35px;
+            page-break-inside: avoid;
+            border-top: 4px solid #c9a054;
+        }
+        .footer-summary h3 {
+            margin-top: 0;
+            color: #c9a054;
+            font-size: 13pt;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .footer-summary ul {
+            margin: 0;
+            padding-left: 20px;
+            font-size: 9.5pt;
+            color: #e4ece7;
+        }
+        .footer-summary li {
+            margin-bottom: 8px;
+        }
+        .footer-signature {
+            text-align: center;
+            margin-top: 20px;
+            font-style: italic;
+            color: #bcd4c5;
+            font-size: 10pt;
+            border-top: 1px solid rgba(255,255,255,0.15);
+            padding-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER BANNER -->
+    <div class="hero-banner">
+        <h1>Peta Kurikulum S1 Biologi Unsoed</h1>
+        <p>Master Template & Distribusi Bahan Kajian Lengkap (Semester 1 - 8)</p>
+        <div class="meta-info">Total Kelulusan: 144 SKS • Dokumen Panduan Akademik Resmi</div>
+    </div>
+
+    <!-- TAHUN 1 -->
+    <div class="year-title">Tahun I: Pondasi Ilmu & Kompetensi Dasar</div>
+    
+    <div class="semester-container">
+        <div class="semester-box">
+            <div class="semester-header">
+                <span class="semester-name">Semester 1</span>
+                <span class="semester-sks">20 SKS • Wajib</span>
+            </div>
+            <ul class="course-list">
+                <li class="course-item">
+                    <span class="course-code">BIW1101</span>
+                    <span class="course-title">Biologi Dasar I</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Metode ilmiah, karakteristik makhluk hidup, biologi sel, bioenergetika (respirasi & fotosintesis), hereditas Mendel, dogma sentral, dan dasar evolusi.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW1102</span>
+                    <span class="course-title">Kimia</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Struktur atom, ikatan kimia, stoikiometri, reaksi dalam larutan, kesetimbangan, termokimia, serta pengenalan makromolekul hayati (karbohidrat, lipid, protein).</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW1103</span>
+                    <span class="course-title">Fisika</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Biomekanika sistem gerak, mekanika fluida hayati, termofisika mahluk hidup, bioptika mata & mikroskop, serta bio-kelistrikan sel saraf.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW1104</span>
+                    <span class="course-title">Biostatistika</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Pengumpulan data, distribusi frekuensi, ukuran pemusatan (mean, median, variansi), probabilitas dasar, serta pengantar uji hipotesis.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW1105</span>
+                    <span class="course-title">Bahasa Indonesia</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Penyusunan laporan saintifik, sitasi dan referensi standar, ejaan baku, penulisan artikel ilmiah, serta pencegahan plagiarisme.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW1106</span>
+                    <span class="course-title">Bahasa Inggris</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Reading comprehension untuk teks/jurnal internasional, kosa kata latin/biologi, teknik skimming, scanning, dan melakukan parafrase artikel ilmiah.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">UNO1001</span>
+                    <span class="course-title">Pendidikan Pancasila</span> <span class="course-sks-tag">(2 SKS)</span>
+                    <div class="course-desc">Landasan historis, yuridis, dan filosofis Pancasila sebagai ideologi negara dan sistem etika berbangsa.</div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="semester-box">
+            <div class="semester-header">
+                <span class="semester-name">Semester 2</span>
+                <span class="semester-sks">18 SKS • Wajib</span>
+            </div>
+            <ul class="course-list">
+                <li class="course-item">
+                    <span class="course-code">BIW1201</span>
+                    <span class="course-title">Biologi Dasar II</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Keanekaragaman hayati (kingdoms), pengantar anatomi tumbuhan dan hewan, konsep dasar interaksi ekologi, serta perilaku organisme.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW1202</span>
+                    <span class="course-title">Biokimia</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Kinetika enzim, vitamin, koenzim, biooksidasi, serta jalur metabolisme utama (glikolisis, siklus krebs, fosforilasi oksidatif).</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW1203</span>
+                    <span class="course-title">Biologi Sel</span> <span class="course-sks-tag">(2 SKS)</span>
+                    <div class="course-desc">Struktur ultra organel sel, spesialisasi membran, mekanisme transpor aktif/pasif, siklus sel (mitosis & meiosis), dan pensinyalan seluler.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW1204</span>
+                    <span class="course-title">Struktur & Perkembangan Tumbuhan I (SPT I)</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Morfologi, struktur, dan anatomi organ vegetatif (akar, batang, daun) serta organ reproduktif tumbuhan tingkat tinggi.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW1205</span>
+                    <span class="course-title">Struktur Hewan</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Histologi jaringan dasar (epitel, ikat, otot, saraf) serta anatomi perbandingan organ dalam kelompok Vertebrata.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">UNO1002</span>
+                    <span class="course-title">Pendidikan Agama</span> <span class="course-sks-tag">(2 SKS)</span>
+                    <div class="course-desc">Penguatan nilai spiritual, moralitas, etika keagamaan, dan toleransi sosial dalam konteks akademis.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">UNO1008</span>
+                    <span class="course-title">Jatidiri Unsoed</span> <span class="course-sks-tag">(2 SKS)</span>
+                    <div class="course-desc">Wawasan kejuangan Panglima Besar Soedirman, moralitas kemitraan, kearifan lokal pedesaan, dan pengembangan kepribadian luhur.</div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- TAHUN 2 -->
+    <div class="year-title">Tahun II: Fisiologi, Sistematika & Inti Kedalaman Biologi</div>
+    
+    <div class="semester-container">
+        <div class="semester-box">
+            <div class="semester-header">
+                <span class="semester-name">Semester 3</span>
+                <span class="semester-sks">21 SKS • Wajib</span>
+            </div>
+            <ul class="course-list">
+                <li class="course-item">
+                    <span class="course-code">BIW2101</span>
+                    <span class="course-title">Fisiologi Hewan I</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Mekanisme pencernaan nutrisi, sistem sirkulasi, respirasi, metabolisme basal, dan manajemen bioenergetika pada hewan.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW2102</span>
+                    <span class="course-title">Fisiologi Tumbuhan I</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Hubungan air pada sel tumbuhan, absorpsi ion, fotosintesis (reaksi terang & gelap C3, C4, CAM), dan asimilasi nitrogen.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW2103</span>
+                    <span class="course-title">Struktur & Perkembangan Tumbuhan II (SPT II)</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Sistem jaringan sekunder, aktivitas kambium, anomali batang, struktur mikroskopis kayu, dan sistem sekresi tumbuhan.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW2104</span>
+                    <span class="course-title">Perkembangan Hewan</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Gametogenesis, fertilisasi, tipe pembelahan embrio, neurulasi, organogenesis, serta prinsip dasar regenerasi dan metamorfosis.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW2105</span>
+                    <span class="course-title">Mikrobiologi</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Dunia prokariot (bakteri, archaea) dan fungi: isolasi, kultivasi, kurva pertumbuhan, pewarnaan sel, serta peranan dalam industri & ekologi.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW2106</span>
+                    <span class="course-title">Genetika</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Penyimpangan semu Mendel, tautan kromosom, crossing over, genetika populasi (Hardy-Weinberg), mutasi kromosom, dan variasi genetik.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW2107</span>
+                    <span class="course-title">Ekologi</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Faktor pembatas lingkungan, struktur komunitas, suksesi, estimasi ukuran populasi, jejaring makanan, dan siklus biogeokimia global.</div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="semester-box">
+            <div class="semester-header">
+                <span class="semester-name">Semester 4</span>
+                <span class="semester-sks">22 SKS • Campuran</span>
+            </div>
+            <ul class="course-list">
+                <li class="course-item">
+                    <span class="course-code">BIW2201</span>
+                    <span class="course-title">Fisiologi Hewan II</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Mekanisme homeostatis tubuh: osmoregulasi, ekskresi urin, sistem endokrin (hormon), konduksi saraf, serta sistem reproduksi lanjutan.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW2202</span>
+                    <span class="course-title">Fisiologi Tumbuhan II</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Zat pengatur tumbuh (fitohormon: auksin, giberelin, dll), fotoperiodisme, vernalisasi, dormansi, dan respons tumbuhan terhadap cekaman lingkungan.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW2203</span>
+                    <span class="course-title">Sistematika Tumbuhan</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Prinsip dasar taksonomi, deskripsi spesimen, pembuatan kunci determinasi, tata nama binomial internasional, dan kekerabatan filogeni Spermatophyta.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW2204</span>
+                    <span class="course-title">Sistematika Hewan I</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Dasar-dasar klasifikasi takson hewan, identifikasi, inventarisasi, dan karakteristik taksonomi kelompok Invertebrata (Avertebrata).</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW2205</span>
+                    <span class="course-title">Biologi Molekuler</span> <span class="course-sks-tag">(2 SKS)</span>
+                    <div class="course-desc">Replikasi DNA, transkripsi, translasi protein, regulasi ekspresi gen, pengantar kloning DNA, serta teknik PCR & elektroforesis.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">UNO1007</span>
+                    <span class="course-title">Pendidikan Kewarganegaraan</span> <span class="course-sks-tag">(2 SKS)</span>
+                    <div class="course-desc">Wawasan nusantara, ketahanan nasional, hak asasi manusia, penegakan hukum demokratis, dan bela negara.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIP---</span>
+                    <span class="course-title">Mata Kuliah Pilihan I & II</span> <span class="course-sks-tag">(6 SKS)</span>
+                    <div class="course-desc">Pengambilan awal kelompok peminatan (misalnya: Mikrobiologi Industri, Hidrobiologi, atau Entomologi).</div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- TAHUN 3 -->
+    <div class="year-title">Tahun III: Aplikasi Praktis & Peminatan Riset Khusus</div>
+    
+    <div class="semester-container">
+        <div class="semester-box">
+            <div class="semester-header">
+                <span class="semester-name">Semester 5</span>
+                <span class="semester-sks">22 SKS • Dominan Pilihan</span>
+            </div>
+            <ul class="course-list">
+                <li class="course-item">
+                    <span class="course-code">BIW3101</span>
+                    <span class="course-title">Sistematika Hewan II</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Klasifikasi tingkat lanjut, determinasi, taksidermi/preservasi spesimen, dan kajian filogenetika kelompok Vertebrata (Pisces, Amphibia, Reptilia, Aves, Mammalia).</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW3102</span>
+                    <span class="course-title">Evolusi</span> <span class="course-sks-tag">(2 SKS)</span>
+                    <div class="course-desc">Bukti paleontologi, seleksi alam, spesiasi, genetika populasi evolusioner, koevolusi, dan rekonstruksi kladogram pohon kehidupan.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW3103</span>
+                    <span class="course-title">Metodologi Penelitian</span> <span class="course-sks-tag">(2 SKS)</span>
+                    <div class="course-desc">Desain eksperimen laboratorium/lapangan, teknik penelusuran literatur ilmiah, etika riset, dan penyusunan proposal penelitian akademis.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIP---</span>
+                    <span class="course-title">Mata Kuliah Pilihan Kelompok Minat</span> <span class="course-sks-tag">(15 SKS)</span>
+                    <div class="course-desc">Pendalaman fokus riset skripsi. Pilihan bebas di bidang Biologi Lingkungan, Biologi Industri, Medis, atau Kultur Jaringan.</div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="semester-box">
+            <div class="semester-header">
+                <span class="semester-name">Semester 6</span>
+                <span class="semester-sks">20 SKS • Praktik Lapangan</span>
+            </div>
+            <ul class="course-list">
+                <li class="course-item">
+                    <span class="course-code">BIW3201</span>
+                    <span class="course-title">Bioetika</span> <span class="course-sks-tag">(2 SKS)</span>
+                    <div class="course-desc">Etika penanganan hewan uji (animal welfare), regulasi GMO, rekayasa genetika manusia, biosafety laboratorium, dan hak kekayaan intelektual (HKI).</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW3202</span>
+                    <span class="course-title">Aplikasi Komputer</span> <span class="course-sks-tag">(1 SKS)</span>
+                    <div class="course-desc">Penggunaan perangkat lunak analisis statistika biologi, visualisasi data grafik ilmiah, dan pengenalan dasar bioinformatika.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW3203</span>
+                    <span class="course-title">Praktik Kerja Lapangan (PKL)</span> <span class="course-sks-tag">(2 SKS)</span>
+                    <div class="course-desc">Pelaksanaan kerja praktek/magang terstruktur di instansi penelitian, industri pangan/farmasi, laboratorium medis, atau lembaga konservasi alam.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIP---</span>
+                    <span class="course-title">Mata Kuliah Pilihan Lanjutan</span> <span class="course-sks-tag">(15 SKS)</span>
+                    <div class="course-desc">Pemantapan teori pendukung riset tugas akhir. Sinkronisasi dengan topik rancangan awal skripsi.</div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- TAHUN 4 -->
+    <div class="year-title">Tahun IV: Pengabdian, Kulminasi Riset & Kelulusan</div>
+    
+    <div class="semester-container">
+        <div class="semester-box">
+            <div class="semester-header">
+                <span class="semester-name">Semester 7</span>
+                <span class="semester-sks">14 SKS • Pengabdian Masyarakat</span>
+            </div>
+            <ul class="course-list">
+                <li class="course-item">
+                    <span class="course-code">UNO4009</span>
+                    <span class="course-title">Kuliah Kerja Nyata (KKN)</span> <span class="course-sks-tag">(3 SKS)</span>
+                    <div class="course-desc">Program pengabdian masyarakat interdisipliner langsung di tingkat pedesaan untuk penyelesaian problem sosial-lingkungan.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIP---</span>
+                    <span class="course-title">Mata Kuliah Pilihan Akhir</span> <span class="course-sks-tag">(11 SKS)</span>
+                    <div class="course-desc">Pemenuhan sisa kredit mata kuliah pilihan untuk melengkapi total syarat kelulusan program studi.</div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="semester-box">
+            <div class="semester-header">
+                <span class="semester-name">Semester 8</span>
+                <span class="semester-sks">7 SKS • Kelulusan Sarjana</span>
+            </div>
+            <ul class="course-list">
+                <li class="course-item">
+                    <span class="course-code">BIW4201</span>
+                    <span class="course-title">Seminar Usulan Penelitian</span> <span class="course-sks-tag">(1 SKS)</span>
+                    <div class="course-desc">Pemaparan terbuka proposal desain riset tugas akhir di hadapan dosen penguji dan rekan mahasiswa.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW4202</span>
+                    <span class="course-title">Skripsi</span> <span class="course-sks-tag">(4 SKS)</span>
+                    <div class="course-desc">Pelaksanaan penelitian eksperimental mandiri, pengambilan data laboratorium/lapangan, dan penyusunan draf karya ilmiah formal.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW4203</span>
+                    <span class="course-title">Seminar Hasil Penelitian</span> <span class="course-sks-tag">(1 SKS)</span>
+                    <div class="course-desc">Presentasi dan pertanggungjawaban ilmiah atas temuan data serta hasil analisis riset skripsi yang telah diselesaikan.</div>
+                </li>
+                <li class="course-item">
+                    <span class="course-code">BIW4204</span>
+                    <span class="course-title">Ujian Pendadaran</span> <span class="course-sks-tag">(1 SKS)</span>
+                    <div class="course-desc">Sidang lisan komprehensif akhir di depan dewan penguji guna penentuan kelulusan akademik memperoleh gelar Sarjana Sains (S.Si).</div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SECTION 5: HIGHLIGHTS & TIPS VISUAL -->
+    <div class="highlight-box">
+        <h4>💡 Kamu nanti bakal ada praktik-praktik di laboratorium:</h4>
+        <p>Beri penanda warna khusus pada tiap mata kuliah yang memiliki komponen <strong>Praktikum Laboratorium</strong> (seperti Biodas, Kimia, Mikrobiologi, Sistematika, dan Fisiologi) karena beban pengerjaan laporan mingguannya membutuhkan alokasi manajemen waktu tersendiri bagi mahasiswa baru.</p>
+    </div>
+
+    <!-- SUMMARY REKAPITULASI -->
+    <div class="footer-summary">
+        <h3>🌿 Ringkasan Struktur Akademik Program Studi</h3>
+        <ul>
+            <li><strong>Syarat Kelulusan Minimum:</strong> 144 SKS keseluruhan yang terbagi atas Kuliah Wajib Institusi/Fakultas dan Kelompok Pilihan.</li>
+            <li><strong>Gelar Akademik:</strong> Sarjana Sains (S.Si.) bidang Ilmu Biologi.</li>
+            <li><strong>Profil Utama Kelulusan:</strong> Peneliti Bidang Hayati, Analis Laboratorium/QC Mutu, dan Pendidik Sains Lingkungan.</li>
+        </ul>
+        <div class="footer-signature">
+            "Didesain khusus sebagai draf panduan belajar komprehensif untuk Shevira • Semangat Seraa!"
+        </div>
+    </div>
+
+</body>
+</html>
